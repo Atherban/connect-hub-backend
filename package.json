@@ -1,0 +1,23 @@
+{
+  "name": "connecthub-server",
+  "version": "1.0.0",
+  "description": "ConnectHub social media backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "dev:watch": "node --watch index.js",
+    "seed": "node scripts/seed.script.js",
+    "seed:reset": "node scripts/seed.script.js --reset"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^7.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.8.6",
+    "multer": "^1.4.5-lts.1"
+  }
+}
